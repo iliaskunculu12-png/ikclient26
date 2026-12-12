@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"ikclient","version":"2.0","name":"Ik Client","environment":"client","entrypoints":{"client":["de.ik.IkClient"]},"depends":{"minecraft":"~26.4","fabric-api":"*"}}
