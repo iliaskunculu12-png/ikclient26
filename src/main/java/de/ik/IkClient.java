@@ -128,7 +128,7 @@ public class IkClient implements ClientModInitializer {
                             || be instanceof ShulkerBoxBlockEntity) {
                         containers++;
                         storage.add(new Mark(be.getBlockPos(), 0xFFFFFF00));
-                    } else if (be instanceof BedBlockEntity || be instanceof AbstractFurnaceBlockEntity) {
+                    } else if (be instanceof BrewingStandBlockEntity || be instanceof AbstractFurnaceBlockEntity) {
                         living++;
                     }
                 }
